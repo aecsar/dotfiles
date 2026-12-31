@@ -40,3 +40,4 @@ if test "$PATH[1]" != "$PNPM_HOME/bin"
   set -gx PATH "$PNPM_HOME/bin" $PATH
 end
 # pnpm end
+~/.local/bin/mise activate fish | source
